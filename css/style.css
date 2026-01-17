@@ -1,0 +1,26 @@
+body{
+    text-align: center;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    display: inline-block;
+    border-radius: 20%;
+    margin: 5px;
+}
+.div1{
+    background-color: chartreuse;
+}
+.div2{
+    background-color: rgb(229, 229, 95);
+}
+.div3{
+    background-color: palevioletred;
+}
+.div4{
+    background-color: violet;
+}
+.blink{
+    background-color: white;
+}
